@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Lumen",
+    "slug": "lumen-photo-editor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Lumen needs access to your photos to import and edit them.",
+        "NSPhotoLibraryAddUsageDescription": "Lumen saves your exported photos to your library."
+      }
+    },
+    "android": {
+      "permissions": ["READ_MEDIA_IMAGES", "WRITE_EXTERNAL_STORAGE"]
+    },
+    "plugins": [
+      ["expo-media-library", {
+        "photosPermission": "Allow Lumen to access your photos.",
+        "savePhotosPermission": "Allow Lumen to save edited photos.",
+        "isAccessMediaLocationEnabled": true
+      }],
+      ["expo-image-picker", { "photosPermission": "Allow Lumen to import your photos." }]
+    ]
+  }
+}
